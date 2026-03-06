@@ -1,0 +1,8 @@
+strands-agents
+duckduckgo-search
+strands-agents-tools
+uv
+ddgs
+boto3
+bedrock-agentcore
+bedrock-agentcore-starter-toolkit == 0.1.19
